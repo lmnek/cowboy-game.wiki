@@ -2,9 +2,10 @@
 
 Toto je wiki dokumentace k semestrální práci z předmětu **PJV**:
 
-* [Základní informace](info)
-* [Objektový návrh](oop)
-* [Assety](assets)
+* [Základní informace](Info)
+* [Manuál](Manual)
+* [Objektový návrh](OOP)
+* [Vizuální stránka](Visual)
 
-## Návrhy
-* [Návrhy při vypracovávání](ideas)
+## Vývoj
+* [Návrhy při vypracovávání](Ideas)
