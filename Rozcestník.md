@@ -1,9 +1,9 @@
-Toto je wiki dokumentace k semestrální práci z předmětu **PJV**:
-``
-* [Základní informace](Základní-informace)
-* [Manuál](Manuál)
-* [Objektový návrh](Objektový-návrh)
-* [Art](Art)
+Toto je wiki dokumentace k semestrální práci z předmětu PJV:
+
+* [Základní informace](Dokumentace/Základní-informace)
+* [Manuál](Dokumentace/Manuál)
+* [Objektový návrh](Dokumentace/Objektový-návrh)
+* [Art](Dokumentace/Art)
 
 ## Vývoj
-* [Návrhy při vypracovávání](Návrhy)
+* [Návrhy při vypracovávání](Vývoj/Návrhy)
