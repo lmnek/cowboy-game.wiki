@@ -1,5 +1,3 @@
-# Rozcestník semestrální práce 
-
 Toto je wiki dokumentace k semestrální práci z předmětu **PJV**:
 
 * [Základní informace](Základní informace)
