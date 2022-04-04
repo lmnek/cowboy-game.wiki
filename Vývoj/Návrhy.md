@@ -21,3 +21,6 @@ Pouze poznámky při vývojy:
 
  Wiki
  - Art: pridat animace, screen ze hry
+
+---
+[Úvodní strana](Rozcestník)
