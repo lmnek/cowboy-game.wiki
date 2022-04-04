@@ -1,4 +1,3 @@
-Pouze poznámky při vývojy:
  - collisions
  - props
  - inventory, health, XP
