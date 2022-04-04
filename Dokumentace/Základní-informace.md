@@ -20,11 +20,11 @@ Vytvoření funkčního herního enginu/hry s dodanou dokumentací a následují
 - Načítání informací/savů z JSON souboru
 - Načítání map z CSV souborů
 - Mapa implementovaná jako pole Tilů (políček)
+- Ovládání hlavního hráče s možností pohybu a střelby
 - UI zobrazující inventář, životy a další indikátory
 - Možnost zvedat předměty ze země a interagovat s prostředím (klíč, zbraň, klobouk)
-- Kolize hráče s objekty
+- Kolize hráče s objekty, bojový systém
 - Více typů nepřátel, jejichž inteligence bude běžet na jiném vlákně
-- Souboj s nepřátely střelbou ze zbraně
 - Kompletní designová stránka s animacemi
 - Logování do externích souborů, případně do konzole, s možností nastavení
 - (Vlastní zvukové efekty a hudba)
