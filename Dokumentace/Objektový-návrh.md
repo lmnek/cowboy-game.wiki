@@ -28,11 +28,20 @@ Z třídy **Entity** dědí všichni nepřátelé, hráč a případně NPC.
 
 PROPS, ITEMS, ...
 
-Všechny tyto třídy mají objekt **Sprite**, z kterého můžeme získat obrázek a souřadnice na herní ploše.
+Všechny tyto třídy mají objekt **Sprite**, z kterého lze získat obrázek a souřadnice na herní ploše.
 
 ---
-**_View_** slouží  k vykreslování 
+**_View_** slouží  k vykreslování hry na obrazovku. V konstruktoru se nastaví všechny potřebné grafické prvky, vypočte velikost obrazovky, pozice hráče a zobrazí se okno se hrou.
 
+Každý herní cyklus se volá metoda render(), která postupně vykreslí viditelnou plochu na obrazovku. Nejprve všechny Tiles, které z mapy momentálně jdou vidět. Poté následují další entity a props a nakonec invetář se životy.
+
+S touto třídou se také pojí načítání grafických assetů, které probíhá při spuštění hry. 
+K tomu existují třídy:
+- **AssetUtils** - pomocné metody pro načítání obrázků/souborů
+- **ImageAsset** - enum s obrázky
+- **Animation** - enum s animacemi
+- **Tile** - obrázek jednoho políčka na herní mapě
+- **TileManager** - načítání Tilů a seřazení jich do struktury
 ---
 
 Ke každé této kategorii patří mnoho nezmíněných podpůrných tříd, s kterými ty hlavní interagují.
