@@ -33,7 +33,7 @@ Všechny tyto třídy mají objekt **Sprite**, z kterého lze získat obrázek a
 ---
 **_View_** slouží  k vykreslování hry na obrazovku. V konstruktoru se nastaví všechny potřebné grafické prvky, vypočte velikost obrazovky, pozice hráče a zobrazí se okno se hrou.
 
-Každý herní cyklus se volá metoda render(), která postupně vykreslí viditelnou plochu na obrazovku. Nejprve všechny Tiles, které z mapy momentálně jdou vidět. Poté následují další entity a props a nakonec invetář se životy.
+Každý herní cyklus se volá metoda _render()_, která postupně vykreslí viditelnou plochu na obrazovku. Nejprve všechny Tiles, které z mapy momentálně jdou vidět. Poté následují další entity a props a nakonec invetář se životy.
 
 S touto třídou se také pojí načítání grafických assetů, které probíhá při spuštění hry. 
 K tomu existují třídy:
