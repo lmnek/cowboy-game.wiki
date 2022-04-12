@@ -12,4 +12,4 @@ Java knihovny (Maven):
 
 
 ---
-[Rozcetník](Rozcestník)
+[Úvodní strana](Rozcestník)
