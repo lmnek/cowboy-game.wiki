@@ -9,4 +9,4 @@ Po mapě je možné sbírat různé předměty, tím že přes ně hráč přejd
 // Systém životů
 
 ---
-[Úvodní strana](Rozcetník)
+[Zpět](Dokumentace/Manuál)
