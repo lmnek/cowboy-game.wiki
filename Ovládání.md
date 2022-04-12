@@ -7,3 +7,6 @@ Po mapě je možné sbírat různé předměty, tím že přes ně hráč přejd
 // Přechod přes díry žebříkem
 
 // Systém životů
+
+---
+[Úvodní strana](Rozcetník)
