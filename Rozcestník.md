@@ -5,4 +5,4 @@ Toto je wiki dokumentace k semestrální práci z předmětu PJV:
 * [Objektový návrh](Dokumentace/Objektový-návrh)
 * [Art](Dokumentace/Art)
 * [Použité technologie](Dokumentace/Technologie)
-* [Závěr] (Dokumentace/Závěr)
+* [Závěr](Dokumentace/Závěr)
