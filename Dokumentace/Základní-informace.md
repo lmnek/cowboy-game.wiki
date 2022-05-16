@@ -6,6 +6,7 @@ Vypracující: Kryštof Gärtner
 Studijní obor: OI
 Ročník: 2021/2022
 Začátek vypracovávání projektu: 23-3-2022
+Odevzdání projektu: 18-5-2022
 ---
 ```
 
