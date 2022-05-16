@@ -12,7 +12,9 @@ Hráč má animace do čtyř směrů ve dvou variantách - bez/se zbraní. Pokud
 
 ### Tiles
 
-Celou mapu lze poskládat z následujícího Tilesetu: ![tiles\_](uploads/e548390d542b13111c0ec0956f185bb5/tiles\_.png)  
+Celou mapu lze poskládat z následujícího Tilesetu: 
+
+![tiles\_](uploads/e548390d542b13111c0ec0956f185bb5/tiles\_.png)  
 
 ### Items
 
