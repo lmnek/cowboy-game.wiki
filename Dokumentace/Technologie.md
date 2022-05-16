@@ -3,7 +3,7 @@ Zde je seznam techonologií, které jsem při vývoji použil.
 Programy
 ---
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) - IDE
-* [Asesprite](https://www.aseprite.org/) - vytváření Spritů
+* [Asesprite](https://www.aseprite.org/) - vytváření spritů
 
 Maven dependencies:
 ---
