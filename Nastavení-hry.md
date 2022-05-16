@@ -1,4 +1,4 @@
-## Nastavení hry
+## Konfigurace hry
 
 Ve zdrojovém souboru **Settings** (cvut.gartnkry.control.Settings) lze změnit několik nastavení, které se mohou hodit v případě potřeby konfigurace hry. 
 
@@ -36,7 +36,7 @@ V kořenovém adresáři projektu je soubor log, do kterého logger vypisuje dle
 
 ---
 
-V projektu jsem také vytvořil funkcionální test za pomocí JUnit a TestFX, který zapne hru a otestuje základní herní mechaniky (pohyb, střelba, kolize, předměty).
+V projektu jsem také vytvořil **funkcionální test** za pomocí JUnit a TestFX, který zapne hru a otestuje základní herní mechaniky (pohyb, střelba, kolize, předměty).
 
 ---
 
