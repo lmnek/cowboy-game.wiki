@@ -40,4 +40,4 @@ V projektu jsem také vytvořil funkcionální test za pomocí JUnit a TestFX, k
 
 ---
 
-Zpět
+[Zpět](Dokumentace/Manu%C3%A1l)
