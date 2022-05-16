@@ -4,6 +4,8 @@ Programy
 ---
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) - IDE
 * [Asesprite](https://www.aseprite.org/) - vytváření spritů
+* Excel
+* Git
 
 Maven dependencies:
 ---
