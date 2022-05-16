@@ -29,7 +29,7 @@ Celou mapu lze poskládat z následujícího Tilesetu:
 
 
 # Audio VFX
-Zvuky, které jsem použil jsou ze stránek:
+Zvuky, které jsem použil, jsou ze stránek:
 * https://freesound.org/
 * https://opengameart.org/
 ---
