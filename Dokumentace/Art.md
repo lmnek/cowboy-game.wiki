@@ -3,28 +3,20 @@ Rozhodl jsem se pro hru, která bude mít estetiku pouště na divokém západu.
 
 Vytvořil jsem několik různých pixelartových assetů a animací pomocí programu [Asesprite](https://www.aseprite.org/).
 
-Příklady:
-<details><summary>Hráč</summary>
-![player](uploads/9c1db1972d4668b3701f0a974f4edb5a/player.png)
-![player_no_gun](uploads/8a3f904c6e8df810e6ac62058c64c8e9/player_no_gun.png)
-</details>
-<details><summary>Tiles</summary>
-![sand_1](uploads/ed416de414519f4b551e1d3d0f9af9f0/sand_1.png)&nbsp;&nbsp;
-![sand_2](uploads/7b9565abbf99094469c5ec53377d7520/sand_2.png)&nbsp;&nbsp;
-![sand_3](uploads/c339f223ab4a982465a9f198e5ce20c4/sand_3.png)&nbsp;&nbsp;
+## Animace
+## Tiles
+Celou mapu lze poskládat z následujícího tilesetu:
+![tiles_](uploads/e548390d542b13111c0ec0956f185bb5/tiles_.png)
+## Items
+## Props
+## Entities
 
-![backgorund](uploads/5fe4cfc9c49aa8d226bd50020b9bbacc/backgorund.png)&nbsp;&nbsp;
-![sand_b](uploads/c8674099a1f84bdea84c17deee10dd1f/sand_b.png)&nbsp;&nbsp;
-![sand_l](uploads/74ca71faaa53d6d63dd329481869937a/sand_l.png)&nbsp;&nbsp;
-![sand_lt](uploads/6a0946258c9ab15d9b16db8027b5c684/sand_lt.png) ...
-</details>
-<details><summary>Props</summary>
-![cactus](uploads/ba5aba114175f3f4a0ac7cdde9bc7cca/cactus.png)
-</details>
+![player](uploads/9c1db1972d4668b3701f0a974f4edb5a/player.png)
+
 
 # Audio VFX
-
-# Hudba
-
+Zvuky, které jsem použil jsou ze stránek:
+* https://freesound.org/
+* https://opengameart.org/
 ---
 [Úvodní stránka](Rozcestník)
