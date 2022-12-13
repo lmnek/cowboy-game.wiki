@@ -7,7 +7,7 @@ Programy
 * Excel
 * Git
 
-Maven dependencies:
+Maven dependencies
 ---
 * [JavaFX Controls](https://mvnrepository.com/artifact/org.openjfx/javafx-controls) - platforma pro vývoj aplikace
 * [JavaFX Media](https://mvnrepository.com/artifact/org.openjfx/javafx-media) - přehrávání audia
